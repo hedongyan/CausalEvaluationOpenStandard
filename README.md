@@ -1,1 +1,1 @@
-# CausalEvaluationOpenStandard
+# awesome-causalevaluation-protocol-specification
